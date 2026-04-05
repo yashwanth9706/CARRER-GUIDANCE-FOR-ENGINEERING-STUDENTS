@@ -6,33 +6,33 @@
 
 @layer base {
   body {
-    @apply bg-slate-950 text-slate-50 min-h-screen overflow-x-hidden;
+    @apply bg-[#fdfaf2] text-stone-900 min-h-screen overflow-x-hidden;
     background-image: 
-      radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.15) 0px, transparent 50%),
-      radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
-      radial-gradient(at 50% 100%, rgba(236, 72, 153, 0.1) 0px, transparent 50%);
+      radial-gradient(at 0% 0%, rgba(217, 119, 6, 0.08) 0px, transparent 60%),
+      radial-gradient(at 100% 0%, rgba(245, 158, 11, 0.05) 0px, transparent 60%),
+      radial-gradient(at 50% 100%, rgba(251, 191, 36, 0.06) 0px, transparent 50%);
+    background-attachment: fixed;
   }
 }
 
 @layer components {
   .glass-card {
-    background-color: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-    @apply rounded-3xl p-6 transition-all duration-300 hover:bg-white/15 hover:border-white/30;
+    background-color: rgba(255, 252, 245, 0.9);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(231, 226, 212, 0.8);
+    box-shadow: 0 10px 30px -10px rgba(120, 113, 108, 0.05);
+    @apply rounded-[2rem] p-6 transition-all duration-300 hover:bg-[#fffdf8] hover:border-amber-200 hover:shadow-xl hover:shadow-amber-500/5;
   }
 
   .glass-button {
-    background-color: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-    @apply px-6 py-3 rounded-2xl font-medium transition-all duration-300 active:scale-95 hover:bg-white/20;
+    background: linear-gradient(135deg, rgba(217, 119, 6, 1), rgba(180, 83, 9, 1));
+    border: 1px solid rgba(217, 119, 6, 0.8);
+    box-shadow: 0 8px 16px -6px rgba(217, 119, 6, 0.4);
+    @apply px-6 py-3 rounded-full font-semibold transition-all duration-300 active:scale-95 hover:shadow-amber-500/50 hover:bg-amber-700 text-white tracking-wide;
   }
 
   .glass-input {
-    @apply bg-white/5 border border-white/10 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all;
+    @apply bg-[#fdfcf8] border border-stone-200 rounded-full px-5 py-3.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-all text-sm w-full placeholder:text-stone-400 text-stone-900 shadow-sm;
   }
 }
 

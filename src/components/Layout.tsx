@@ -97,11 +97,11 @@ export function Layout() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-950">
-      <main className="relative z-10">
+    <div className="min-h-screen bg-[#fdfaf2] text-stone-900 flex">
+      <Navbar />
+      <main className="flex-1 relative z-10 w-full md:pl-64 pb-24 md:pb-0">
         <Outlet />
       </main>
-      <Navbar />
     </div>
   );
 }
